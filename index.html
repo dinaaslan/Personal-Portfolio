@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css">
+</head>
+<body>
+    <div class="header">
+        <h1 class="name">Dina Aslan</h1>
+        <ul class="nav-links">
+            <li>
+                <a href="#about">About</a>
+            </li>
+            <li>
+                <a href="#experience">Experience</a>
+            </li>
+            <li>
+                <a href="#projects">Projects</a>
+            </li>
+            <li>
+                <a href="#contact">Contact</a>
+            </li>
+        </ul>
+        <button class="btn" onclick="toggleDarkMode()"></button>
+    </div>
+    <div class="about" id="about">
+        <div class="about-container">
+            <img src="static/IMG_6112.JPG" alt="profile picutre">
+            <div class="info-box">
+                <p>Hello! I am</p>
+                <h1>Dina Aslan</h1>
+                <span>Junior Full Stack Developer</span>
+                <div class="info">
+                    <button class=".btn" onclick="window.open()" onmouseover="changeColor(this, true)" onmouseout="changeColor(this,false)">Download CV</button>
+                    <button class=".btn" onclick="location.href='#contact'" onmouseover="changeColor(this, true)" onmouseout="changeColor(this,false)">Contact Info</button>
+                </div>
+                <div class="socials">
+                    <i class="fa-brands fa-github" onclick="location.href='https://github.com/dinaaslan'"></i>
+                    <i class="fa-brands fa-linkedin" onclick="location.href='https://www.linkedin.com/in/dinaaslan/'"></i>
+                </div>
+            </div>
+        </div>
+    </div>
+    <div id="experience" class="experience">
+        <p>Explore my</p>
+        <h1>Experience</h1>
+        <div class="experience-container"> 
+            <h2 class="experience-title">Frontend Development</h2>
+            <div class="list-container">
+                <div class="lists">
+                <i class="fa-solid fa-check"></i>
+                <div>
+                    <h3>HTML</h3>
+                    <p>Experinced</p>
+                </div>
+                <i class="fa-solid fa-check"></i>
+                <div>
+                    <h3>CSS</h3>
+                    <p>Experinced</p>
+                </div>
+                <i class="fa-solid fa-check"></i>
+                <div>
+                    <h3>JavaScript</h3>
+                    <p>Intermediate</p>
+                </div>
+                <i class="fa-solid fa-check"></i>
+                <div>
+                    <h3>Python</h3>
+                    <p>Beginner</p>
+                </div>
+                <i class="fa-solid fa-check"></i>
+                <div>
+                    <h3>Github</h3>
+                    <p>Intermediate</p>
+                </div>
+                <i class="fa-solid fa-check"></i>
+                <div>
+                    <h3>Node.js</h3>
+                    <p>Intermediate</p>
+                </div>
+                </div>
+            </div>
+        </div>
+
+    </div>
+    <div id="projects" class="projects">
+        <p>Browse My Recent</p>
+        <h1>Projects</h1>
+        <div class="project-container">
+            <div class="project">
+                <img src="./static/project1.png" alt="project1">
+                <h2>Project 1</h2>
+                <button onclick="location.href='https://github.com/dinaaslan/Dojo-Weather'" onmouseover="changeColor(this, true)" onmouseout="changeColor(this,false)">Github</button>
+            </div>
+            <div class="project">
+                <img src="./static/project2.png" alt="project2">
+                <h2>Project 2</h2>
+                <button onclick="location.href='https://github.com/dinaaslan/Likes-'" onmouseover="changeColor(this, true)" onmouseout="changeColor(this,false)">Github</button>
+            </div>
+            <div class="project">
+                <img src="./static/project3.png" alt="project3">
+                <h2>Project 3</h2>
+                <button onclick="location.href='https://github.com/dinaaslan/Making-Connections-'" onmouseover="changeColor(this, true)" onmouseout="changeColor(this,false)">Github</button>
+            </div>
+        </div>
+    </div>
+    <div id="contact" class="contact">
+        <p>Get in Touch</p>
+        <h1>Contact me</h1>
+        <div class="contact-info-container">
+            <div class="contact-info">
+                <i class="fa-solid fa-envelope"></i>
+                <p><a href="mailto:dinag.r.aslan@gmail.com">Dinag.r.aslan@gmail.com</a></p>
+            </div>
+            <div class="contact-info">
+                <i class="fa-brands fa-linkedin"></i>
+                <p><a href="https://github.com/dinaaslan">linkedin</a></p>
+            </div>
+        </div>
+    </div>
+    <script src="main.js"></script>
+</body>
+</html>
